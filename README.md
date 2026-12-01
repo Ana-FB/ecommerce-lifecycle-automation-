@@ -162,8 +162,6 @@ El dashboard sí muestra métricas de efectividad (recordatorios enviados, tasa 
 
 **Ana Ferreira**
 
-**AI Automation Specialist | Data Engineer Junior | AI Engineer en formación | BI & Data Analytics**
-
 💼 [LinkedIn](TU_LINKEDIN)
 
 ### Especialidades
