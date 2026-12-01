@@ -157,9 +157,6 @@ Demo funcional desarrollada con **datos de prueba**, simulados mediante Postman.
 El dashboard sí muestra métricas de efectividad (recordatorios enviados, tasa de conversión, recomendaciones aceptadas, etc.), pero corresponden a eventos de prueba generados manualmente — no a tráfico real de una tienda. El objetivo es demostrar la **capacidad de trazabilidad y medición** del sistema, no representar resultados comerciales reales.
 
 En una implementación real, conectando los workflows con la plataforma de e-commerce y tráfico genuino de clientes, estas mismas vistas y el mismo dashboard reflejarían métricas de negocio reales sin necesidad de cambios en la arquitectura.
-
-Esto deja claro que la infraestructura de medición es real y funcional, solo que corrida con datos de prueba en vez de tráfico real — que es justo el punto fuerte que querés mostrar (que el sistema mide, no que los números sean reales).
-
 ---
 
 ## 👩‍💻 Proyecto desarrollado por
